@@ -1,5 +1,10 @@
 # 2026-journal
 
+## 11/30/26 - Monday 
+- no plans yet.
+- do more cycling. look to start gym back up soon.
+- run motorcycle to make sure engine's healthy and battery's charging. go for a ride while weather's nice. 
+
 ## 11/29/26 - Sunday
 - get some cardio in. got an hour of cycling in.
 - gave away tangerines to pizza people, and to landlord. still have to give a lot away
