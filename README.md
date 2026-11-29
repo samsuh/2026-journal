@@ -1,5 +1,8 @@
 # 2026-journal
 
+## 11/29/26 - Sunday
+- get some cardio in.
+
 ## 11/28/26 - Saturday 
 - H leaves Korea
 - back home
