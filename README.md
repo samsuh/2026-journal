@@ -1,7 +1,8 @@
 # 2026-journal
 
 ## 11/29/26 - Sunday
-- get some cardio in.
+- get some cardio in. got an hour of cycling in.
+- gave away tangerines to pizza people, and to landlord. still have to give a lot away
 
 ## 11/28/26 - Saturday 
 - H leaves Korea
