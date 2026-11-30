@@ -3,7 +3,7 @@
 ## 11/30/26 - Monday 
 - no plans yet.
 - do more cycling. look to start gym back up soon.
-- run motorcycle to make sure engine's healthy and battery's charging. go for a ride while weather's nice. 
+- run motorcycle to make sure engine's healthy and battery's charging. go for a ride while weather's nice. checked tires, but im blocked in so i didnt start it up. check again at night and if it's open, go deliver some tangerines. 
 
 ## 11/29/26 - Sunday
 - get some cardio in. got an hour of cycling in.
