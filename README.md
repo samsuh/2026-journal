@@ -1,5 +1,8 @@
 # 2026-journal
 
+## 12/1/26 - Tuesday
+- start motorcycle
+
 ## 11/30/26 - Monday 
 - no plans yet.
 - do more cycling. look to start gym back up soon.
