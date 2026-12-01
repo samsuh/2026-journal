@@ -1,5 +1,9 @@
 # 2026-journal
 
+## 12/2/26 - Wednesday 
+- AI stuff
+- motorcycle bump start to recharge
+
 ## 12/1/26 - Tuesday
 - start motorcycle. nope! gave it a shot and lights came on but didnt start. prob a weak battery from being left untouched for a month or more. try bump starting it tomorrow during light. 
 
