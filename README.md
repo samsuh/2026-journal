@@ -1,5 +1,8 @@
 # 2026-journal
 
+## 12/5/26 - Saturday 
+- keep doing cycling. fill dead time with some cycling to get some cardio in. 
+
 ## 12/4/26 - Friday 
 - Work on practicing claude
 - look into gym.
