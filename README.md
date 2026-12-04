@@ -3,7 +3,8 @@
 ## 12/4/26 - Friday 
 - Work on practicing claude
 - look into gym.
-- cover bike again. wait for jump starter to arrive in a few days. 
+- cover bike again. wait for jump starter to arrive in a few days.
+- narang auction completes at midnight at the start of 12/6. keep an eye on it
 
 ## 12/3/26 - Thursday 
 - tired af from staying out all night
