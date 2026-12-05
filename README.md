@@ -3,6 +3,7 @@
 ## 12/6/26 - Sunday 
 - So I'm committed now to Narang.ai so let's give it a solid block of effort. Start small and iterate. Try to focus on the core deliverable without getting fancy. Make it exist first, and improve on it.
 - starting to do some market validation
+- ai stuff is pretty motivating because im seeing good progress on results. i'm not sure i yet have internalized it, since i havent really worked with it often enough. i need to get my reps in to digest this better and extract the useful parts, and start to rework parts of it. i need to build fluency by experimenting, so i can gain a better mastery of what it's doing and tailor it to my needs when my needs change later.
 
 ## 12/5/26 - Saturday 
 - keep doing cycling. fill dead time with some cycling to get some cardio in. cycling done.
