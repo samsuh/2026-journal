@@ -1,7 +1,8 @@
 # 2026-journal
 
 ## 12/6/26 - Sunday 
-- So I'm committed now to Narang.ai so let's give it a solid block of effort. Start small and iterate. Try to focus on the core deliverable without getting fancy. Make it exist first, and improve on it. 
+- So I'm committed now to Narang.ai so let's give it a solid block of effort. Start small and iterate. Try to focus on the core deliverable without getting fancy. Make it exist first, and improve on it.
+- starting to do some market validation
 
 ## 12/5/26 - Saturday 
 - keep doing cycling. fill dead time with some cycling to get some cardio in. cycling done.
