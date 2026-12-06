@@ -1,5 +1,10 @@
 # 2026-journal
 
+## 12/7/26 - Monday 
+- make progress on the ai course
+- make some progress on narangAI
+- cycle
+
 ## 12/6/26 - Sunday 
 - So I'm committed now to Narang.ai so let's give it a solid block of effort. Start small and iterate. Try to focus on the core deliverable without getting fancy. Make it exist first, and improve on it.
 - starting to do some market validation
