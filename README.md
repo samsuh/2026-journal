@@ -4,6 +4,7 @@
 - make progress on the ai course
 - make some progress on narangAI
 - cycle
+- call m&d and discuss their travel plans. 
 
 ## 12/6/26 - Sunday 
 - So I'm committed now to Narang.ai so let's give it a solid block of effort. Start small and iterate. Try to focus on the core deliverable without getting fancy. Make it exist first, and improve on it.
