@@ -1,7 +1,12 @@
 # 2026-journal
 
+## 12/8/26 - Tuesday 
+- didnt cycle yesterday. cycle today.
+- 
+
 ## 12/7/26 - Monday 
 - make progress on the ai course
+  - spent a good amt of time on it mostly reviewing. it's easier to take in the second or third time through. 
 - make some progress on narangAI
   - travel concierge concept is not getting very strong feedback. maybe consider a pivot to 'trip architecting' where the ai will help visualize and explore options to lock into an itinerary dashboard
 - cycle
