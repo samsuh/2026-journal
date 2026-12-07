@@ -3,6 +3,7 @@
 ## 12/7/26 - Monday 
 - make progress on the ai course
 - make some progress on narangAI
+  - travel concierge concept is not getting very strong feedback. maybe consider a pivot to 'trip architecting' where the ai will help visualize and explore options to lock into an itinerary dashboard
 - cycle
 - call m&d and discuss their travel plans. agreed to meet after day1 hospital. maybe for dinner then take them to their hotel and stuff. 
 - damn. sleeping so late; 8am. woke up around noon then around 330pm 
