@@ -2,7 +2,7 @@
 
 ## 12/8/26 - Tuesday 
 - didnt cycle yesterday. cycle today.
-- 
+- read through week2day3 lab on my own without the lecture
 
 ## 12/7/26 - Monday 
 - make progress on the ai course
