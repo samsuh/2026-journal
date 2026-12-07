@@ -4,8 +4,8 @@
 - make progress on the ai course
 - make some progress on narangAI
 - cycle
-- call m&d and discuss their travel plans.
-- damn. sleeping so late; 8am 
+- call m&d and discuss their travel plans. agreed to meet after day1 hospital. maybe for dinner then take them to their hotel and stuff. 
+- damn. sleeping so late; 8am. woke up around noon then around 330pm 
 
 ## 12/6/26 - Sunday 
 - So I'm committed now to Narang.ai so let's give it a solid block of effort. Start small and iterate. Try to focus on the core deliverable without getting fancy. Make it exist first, and improve on it.
