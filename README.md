@@ -1,7 +1,7 @@
 # 2026-journal
 
 ## 12/8/26 - Tuesday 
-- didnt cycle yesterday. cycle today.
+- didnt cycle yesterday. cycle today. done. nice ride, felt strong. 
 - read through week2day3 lab on my own without the lecture
 
 ## 12/7/26 - Monday 
