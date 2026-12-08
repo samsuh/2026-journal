@@ -3,7 +3,8 @@
 ## 12/8/26 - Tuesday 
 - didnt cycle yesterday. cycle today. done. nice ride, felt strong. 
 - read through week2day3 lab on my own without the lecture. done. helped to read it from the lab, instead of listening to instructor yap.
-  - it feels like it's mostly a matter of describing the flow in enough detail, and build it up in steps. 
+  - it feels like it's mostly a matter of describing the flow in enough detail, and build it up in steps.
+- the agent swarm chapter is not hitting. im understanding it, but i dont feel that i 'need' it at the moment. ill just get through it and revisit it later. i do plan on finishing this entire course, do the other course, then come back and redo this entire course again. my brain seems to need repeated focused exposure to run and rerun and rerun the same info over my brain for it to stick at some point. 
 
 ## 12/7/26 - Monday 
 - make progress on the ai course
