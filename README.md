@@ -2,7 +2,8 @@
 
 ## 12/8/26 - Tuesday 
 - didnt cycle yesterday. cycle today. done. nice ride, felt strong. 
-- read through week2day3 lab on my own without the lecture. done. helped to read it from the lab, instead of listening to instructor yap
+- read through week2day3 lab on my own without the lecture. done. helped to read it from the lab, instead of listening to instructor yap.
+  - it feels like it's mostly a matter of describing the flow in enough detail, and build it up in steps. 
 
 ## 12/7/26 - Monday 
 - make progress on the ai course
