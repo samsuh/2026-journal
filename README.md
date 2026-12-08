@@ -1,5 +1,9 @@
 # 2026-journal
 
+## 12/9/26 - Wednesday 
+- m&d visit seoul
+- started the ai-sdlc ai-native software engineer course, taking some time away from the FDE course. it's actually pretty helpful. a lot of review across both, but it's a little different, and it has some useful stuff. 
+
 ## 12/8/26 - Tuesday 
 - didnt cycle yesterday. cycle today. done. nice ride, felt strong. 
 - read through week2day3 lab on my own without the lecture. done. helped to read it from the lab, instead of listening to instructor yap.
