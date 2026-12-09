@@ -1,5 +1,10 @@
 # 2026-journal
 
+## 12/10/26 - Thursday 
+- m&d still in seoul. check in when im awake
+- look to complete narang.ai acquisition
+- get some exercise
+
 ## 12/9/26 - Wednesday 
 - m&d visit seoul
 - started the ai-sdlc ai-native software engineer course, taking some time away from the FDE course. it's actually pretty helpful. a lot of review across both, but it's a little different, and it has some useful stuff.
