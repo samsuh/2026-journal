@@ -3,6 +3,7 @@
 ## 12/10/26 - Thursday 
 - m&d still in seoul. check in when im awake
 - look to complete narang.ai acquisition
+- start narang repo
 - get some exercise
 
 ## 12/9/26 - Wednesday 
