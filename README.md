@@ -2,7 +2,8 @@
 
 ## 12/9/26 - Wednesday 
 - m&d visit seoul
-- started the ai-sdlc ai-native software engineer course, taking some time away from the FDE course. it's actually pretty helpful. a lot of review across both, but it's a little different, and it has some useful stuff. 
+- started the ai-sdlc ai-native software engineer course, taking some time away from the FDE course. it's actually pretty helpful. a lot of review across both, but it's a little different, and it has some useful stuff.
+- random guy passed out on line 2 while i was on my way to meet m&d. i got to press the emergency call button. the train was held up at the next station for a few minutes while station attendants came to check out whats happening and take the guy off the train because he started to regain consciousness 
 
 ## 12/8/26 - Tuesday 
 - didnt cycle yesterday. cycle today. done. nice ride, felt strong. 
