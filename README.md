@@ -3,8 +3,9 @@
 ## 12/10/26 - Thursday 
 - m&d still in seoul. check in when im awake
 - look to complete narang.ai acquisition
-- start narang repo
-- get some exercise
+- start narang repo. done 
+- get some exercise. cycling done. 
+- set .env, setup services and wire it up like database and email. check what else needs to be done to progress. 
 
 ## 12/9/26 - Wednesday 
 - m&d visit seoul
