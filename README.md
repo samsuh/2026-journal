@@ -1,5 +1,9 @@
 # 2026-journal
 
+## 12/11/26 - Friday
+- made lots of progress on narang. got to staging. need to finish setting up the different processes, and then get it all working together. once the foundation is set, can start feature development and all the real work.
+- m&d leaving today. try to be nice. 
+
 ## 12/10/26 - Thursday 
 - set .env, setup services and wire it up like database and email. check what else needs to be done to progress. 
 - look to complete narang.ai acquisition
