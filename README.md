@@ -1,10 +1,13 @@
 # 2026-journal
 
+## 12/12/26 - Saturday 
+- continue working on narang. start getting some feedback on the initial builds to re-orient objectives. 
+
 ## 12/11/26 - Friday
 - made lots of progress on narang. got to staging. need to finish setting up the different processes, and then get it all working together. once the foundation is set, can start feature development and all the real work.
   - great progress on narang so far. way ahead of schedule. 
 - m&d leaving today. try to be nice. they left early and i slept late. they got there fine though.
-- get some exercise. 
+- get some exercise. cycling. did ramp test, got ftp of 210w. had lots of energy after the ramptest overwhelmed me. i have more to give, it's probably more mental than physical at that point. 
 
 ## 12/10/26 - Thursday 
 - set .env, setup services and wire it up like database and email. check what else needs to be done to progress. 
