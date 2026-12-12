@@ -2,6 +2,7 @@
 
 ## 12/12/26 - Saturday 
 - continue working on narang. start getting some feedback on the initial builds to re-orient objectives. first feedback interview completed. P01 feedback entered into project.
+  - made great progress. id say the mvp is basically finished from traveler side, aside from having real data in there. have to check from staff side and tinker with it a bit. 
 - maybe take a break. how to optimize credit usage when not actively developing?
 
 ## 12/11/26 - Friday
