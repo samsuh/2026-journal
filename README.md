@@ -1,7 +1,8 @@
 # 2026-journal
 
 ## 12/13/26 - Sunday
-- went a little overboard on Narang. made a ton of progress, ran out of usage, so upgraded plans. Still have to wait 7 days before i can get the api credits, but im definitely getting a lot of use out of the subscription already. 
+- went a little overboard on Narang. made a ton of progress, ran out of usage, so upgraded plans. Still have to wait 7 days before i can get the api credits, but im definitely getting a lot of use out of the subscription already.
+  - its weird how there's a motivation to be productive and not waste usage capacity. 
 
 ## 12/12/26 - Saturday 
 - continue working on narang. start getting some feedback on the initial builds to re-orient objectives. first feedback interview completed. P01 feedback entered into project.
