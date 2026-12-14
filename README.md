@@ -1,5 +1,13 @@
 # 2026-journal
 
+## 12/15/26 - Tuesday
+- Showing Narang to J at 3am
+- Korea Tour Guide hangout at 11am in Jonggak 
+
+## 12/14/26 - Monday 
+- i missed updating today. flew by fast. all went into narang
+- i did cycling for an hour 
+
 ## 12/13/26 - Sunday
 - went a little overboard on Narang. made a ton of progress, ran out of usage, so upgraded plans. Still have to wait 7 days before i can get the api credits, but im definitely getting a lot of use out of the subscription already.
   - its weird how there's a motivation to be productive and not waste usage capacity.
