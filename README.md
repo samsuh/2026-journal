@@ -2,7 +2,8 @@
 
 ## 12/15/26 - Tuesday
 - Showing Narang to J at 3am
-- Korea Tour Guide hangout at 11am in Jonggak 
+- Korea Tour Guide hangout at 11am in Jonggak - hung out with A and entrepreneurial doctor lady.
+  - follow up with A in like a week to get feedback on Narang
 
 ## 12/14/26 - Monday 
 - i missed updating today. flew by fast. all went into narang
