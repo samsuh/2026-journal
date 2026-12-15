@@ -1,7 +1,7 @@
 # 2026-journal
 
 ## 12/16/26 - Wednesday 
-- Go through Trisha's UX walkthrough on Narang
+- Go through Trisha's UX walkthrough on Narang (Video/Narang/)
 - meet M at some point today? confirm. or tomorrow's prob better. coordinate with L.
 - exercise 
 
