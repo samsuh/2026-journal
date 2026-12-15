@@ -1,5 +1,10 @@
 # 2026-journal
 
+## 12/16/26 - Wednesday 
+- Go through Trisha's UX walkthrough on Narang
+- meet M at some point today? confirm. or tomorrow's prob better. coordinate with L.
+- exercise 
+
 ## 12/15/26 - Tuesday
 - Showing Narang to J at 3am
 - Korea Tour Guide hangout at 11am in Jonggak - hung out with A and entrepreneurial doctor lady.
