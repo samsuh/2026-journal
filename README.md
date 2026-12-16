@@ -1,9 +1,12 @@
 # 2026-journal
 
+## 12/17/26 - Thursday 
+- no plans, just recover and reset and sleep. do stuff if you can. 
+
 ## 12/16/26 - Wednesday 
-- Go through Trisha's UX walkthrough on Narang (Video/Narang/)
-- meet M at some point today? confirm. or tomorrow's prob better. coordinate with L.
-- exercise 
+- didnt get to it. Go through Trisha's UX walkthrough on Narang (Video/Narang/) 
+- meet M at some point today? confirm. or tomorrow's prob better. coordinate with L. done.
+- exercise. didnt get to it 
 
 ## 12/15/26 - Tuesday
 - Showing Narang to J at 3am
