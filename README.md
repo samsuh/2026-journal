@@ -1,5 +1,14 @@
 # 2026-journal
 
+## 12/19/26 - Saturday 
+- rest day
+- maybe do some exercise. 
+
+## 12/18/26 - Friday 
+time flew. where did that day even go? 
+- set up coding agent dual setup
+- went to L's bday in HBC/Hannam.
+
 ## 12/17/26 - Thursday 
 - no plans, just recover and reset and sleep. do stuff if you can. 
 
