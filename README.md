@@ -2,7 +2,8 @@
 
 ## 12/19/26 - Saturday 
 - rest day
-- maybe do some exercise. 
+- maybe do some exercise.
+- spending time getting agents to create a syncing workflow to speed things up later 
 
 ## 12/18/26 - Friday 
 time flew. where did that day even go? 
