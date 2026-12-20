@@ -1,5 +1,13 @@
 # 2026-journal
 
+## 12/21/26 - Monday 
+- get the api stuff out, finish up frontend development, start integrating and polishing up the full mvp, and start locking things down into versioning form. prep for like a end of january mvp finish, and launch into alpha.
+  - lots to do before then if want it to go well. 
+
+## 12/20/26 - Sunday
+- m&d came to seoul
+  - met up with them gave them some gifts. they look tired man. 
+
 ## 12/19/26 - Saturday 
 - rest day
 - maybe do some exercise.
