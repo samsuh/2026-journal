@@ -1,5 +1,9 @@
 # 2026-journal
 
+## 12/22/26 - Tuesday 
+- just chugging along. making good progress on narang.
+- opus 5.6 released with a reset token good til christmas and a 2x usage multiplier til early jan. great for me in the thick of building rn. 
+
 ## 12/21/26 - Monday 
 - get the api stuff out, finish up frontend development, start integrating and polishing up the full mvp, and start locking things down into versioning form. prep for like a end of january mvp finish, and launch into alpha.
   - lots to do before then if want it to go well. 
