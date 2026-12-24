@@ -1,5 +1,12 @@
 # 2026-journal
 
+## 12/24/26 - Thursday 
+- still hard at work. should check in with mom.
+- i should get back to exercising. 
+
+## 12/23/26 - Wednesday 
+- so much work. got a lot done. hopefully its worth it 
+
 ## 12/22/26 - Tuesday 
 - just chugging along. making good progress on narang.
 - opus 5.6 released with a reset token good til christmas and a 2x usage multiplier til early jan. great for me in the thick of building rn. 
