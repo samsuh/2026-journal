@@ -1,5 +1,9 @@
 # 2026-journal
 
+## 12/25/26 - Friday
+- merry christmas. was nice chatting with sister and watching her family open gifts and stuff
+- going to visit m&d in hospital after surgery. hang out for a bit. bring mom her present. find dad a present. 
+
 ## 12/24/26 - Thursday 
 - still hard at work. should check in with mom.
 - i should get back to exercising. 
