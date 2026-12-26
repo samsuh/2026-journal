@@ -1,5 +1,8 @@
 # 2026-journal
 
+## 12/26/26 - Saturday 
+- almost done with this year. it went by pretty fast. 
+
 ## 12/25/26 - Friday
 - merry christmas. was nice chatting with sister and watching her family open gifts and stuff
 - going to visit m&d in hospital after surgery. hang out for a bit. bring mom her present. find dad a present. 
