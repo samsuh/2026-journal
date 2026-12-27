@@ -1,5 +1,11 @@
 # 2026-journal
 
+## 12/28/26 - Monday 
+- locking in a version and starting to test
+
+## 12/27/26 - Sunday 
+- time flies. starting to wrap up first phase of narang 
+
 ## 12/26/26 - Saturday 
 - almost done with this year. it went by pretty fast. 
 
