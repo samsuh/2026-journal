@@ -1,5 +1,8 @@
 # 2026-journal
 
+## 12/29/26 - Tuesday 
+- hard at work. pretty hyperfocused. stressful when hitting a tangle in workflow, blocking productivity. 
+
 ## 12/28/26 - Monday 
 - locking in a version and starting to test
 
