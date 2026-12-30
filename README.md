@@ -1,5 +1,8 @@
 # 2026-journal
 
+## 12/30/26 - Wednesday 
+- year's almost over. it's been a pretty good year. 
+
 ## 12/29/26 - Tuesday 
 - hard at work. pretty hyperfocused. stressful when hitting a tangle in workflow, blocking productivity. 
 
