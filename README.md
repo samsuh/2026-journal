@@ -1,5 +1,8 @@
 # 2026-journal
 
+## 12/31/26 - Thursday
+- Happy New Year :) went to a gathering at B's place. L and M were there as well. surprisingly Y showed up, but glad she seems to be doing ok. was a nice time overall. 
+
 ## 12/30/26 - Wednesday 
 - year's almost over. it's been a pretty good year. 
 
