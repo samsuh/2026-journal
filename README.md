@@ -1,5 +1,470 @@
 # 2026-journal
 
+2026 summary: 
+
+# 2026: From Drifting to Building
+
+A year of exploration, physical transformation, and searching for purpose. You started with music, discovered endurance cycling, wrestled with direction and belonging, and ended the year building something you genuinely cared about.
+
+**Highlights**
+- Recorded an hour-long DJ set and taught a DJ lesson.
+- Cycled 106 km within a month of getting your bike.
+- Increased cycling FTP by 27% while maintaining strength training.
+- Traveled to Japan and Hawaii, and spent meaningful time with family.
+- Turned Narang.ai from an idea into a working prototype.
+- Maintained an almost daily journal throughout the year.
+
+**Biggest lessons**
+
+You're more disciplined than you give yourself credit for. You thrive with measurable progress, meaningful projects and genuine human connection. Your biggest challenges are directing your attention, maintaining balance and finishing what you start.
+
+**Advice for 2027**
+- Ship Narang and get real users.
+- Finish your original music resolutions.
+- Protect your sleep, exercise and attention from trading and hyperfocus.
+- Invest in recurring, real-world friendships.
+- Stop measuring every day's worth by its productivity.
+
+### 2027: The Year of Making Things Real
+
+You've spent enough time preparing. Trust your abilities, commit to fewer things, and see them through.
+
+Long version: 
+# Your 2026, in retrospect
+
+**I think 2026 was a year of rediscovering what you're capable of, while trying to figure out what you actually want to do with those capabilities.**
+
+You started the year wanting a creative outlet, spent the middle of it becoming surprisingly athletic, went through a period of restlessness and searching for purpose, and ended it building something you genuinely cared about.
+
+There were stretches of remarkable discipline, stretches of drifting, some painful financial experiences, adventures, family time, and a lot of learning.
+
+What stands out to me is how much you accomplished during a year in which you so frequently felt like you weren't accomplishing enough.
+
+---
+
+## The four chapters of your year
+
+### January–March | The creative experiment 🎹
+
+You started the year with two resolutions:
+
+- Write, record and share an original song.
+- Perform a public DJ set somewhere in Seoul.
+
+You immersed yourself in music theory, piano, DJing, audio engineering, signal processing and music production. You bought a keyboard, practiced scales, experimented with DAWs, and simultaneously picked up Three.js.
+
+Some particularly good moments:
+
+- **February 12:** Someone told you, *“You fucking nailed the mix.”*
+- **February 19:** You set out to record a 30-minute DJ set and ended up recording an hour.
+- **March 8:** You finally got something into your DAW and wrote, *“it sucked! but it was not zero.”*
+- **April 1:** You actually taught someone a DJ lesson, adapting to completely different equipment than you'd prepared for.
+
+I couldn't find confirmation that you completed either original resolution. But you went from studying DJing to teaching it within three months. That's pretty impressive.
+
+This period also introduced one of the biggest themes of your year:
+
+> “I think I need something more engaging than learning stuff.”
+>
+> — February 23
+
+You love learning. But learning alone doesn't seem to give you the sense of fulfillment you're looking for.
+
+### April–July | The athletic era 🚴
+
+This might have been my favorite chapter of your journal.
+
+You took a spontaneous motorcycle trip to Daegu, picked up cycling, started working with a powerlifting coach, and became deeply invested in improving your physical capabilities.
+
+Your cycling progression was particularly remarkable.
+
+| Date | Milestone |
+|---|---|
+| April 18 | Rode your newly acquired bicycle 25 km home |
+| May 9 | Initial FTP of 158 watts |
+| May 15 | Broke 50 km with a 57.53 km ride |
+| May 17 | Set out to do 60 km and rode **106 km** |
+| June 17 | Completed another 100 km ride |
+| July 4 | FTP reached 200 watts |
+| July 29 | Intended to ride 30–50 km and accidentally did 91 km |
+
+That's a roughly **27% increase in measured FTP in under two months**, alongside regular strength training.
+
+You also learned bike maintenance, experimented with components, improved your lifting technique and developed a much deeper understanding of physical training.
+
+And you still made time for life outside your routines:
+
+- A trip to Japan in June.
+- Hawaii with your sister and her family in July.
+- Rides along the Han River and through Seoul Forest.
+- Friends, meetups and time with your parents.
+
+There was something particularly healthy about this period. You had measurable progress, physical activity, regular routines, adventures and opportunities to get out of your own head.
+
+### August–October | The search for direction 🧭
+
+This seemed like the most emotionally difficult stretch of the year.
+
+The novelty of cycling started wearing off. You explored programming again, calculus, AI and potential career directions. Your sleep schedule became increasingly irregular. Your eye condition required ongoing attention. Trading became a significant source of stress, including what you described as the worst trading day of your life.
+
+You were also becoming increasingly disillusioned with your online communities.
+
+The September 15 entry feels like one of the most important things you wrote all year:
+
+> “i dont have a purpose and i feel like im just being led around by currents, and im not taking charge of navigating and steering; just drifting. need a destination to steer somewhere.”
+
+And on October 21, you confronted something equally important about belonging:
+
+> “im just doing it cuz i want to be wanted and i want to be included in the community. i should find a community that's more real and actually matters to my life.”
+
+Those are unusually honest observations.
+
+I think this period helped clarify several things you were missing:
+
+- A meaningful project with a destination.
+- Relationships with genuine reciprocity.
+- A sense of being useful to other people.
+- More control over where your attention goes.
+- Something to organize your life around.
+
+Even during this period, you continued going to the gym, managed your medical appointments, explored new ideas, went on dates and made efforts to socialize.
+
+You were struggling with direction, but you hadn't given up on finding it.
+
+### November–December | Becoming a builder again 💻
+
+This was a really encouraging way to end the year.
+
+November brought hiking, dates, family time in Jeju, some encouraging news about your eye, and renewed interest in software development and AI.
+
+Then something clicked.
+
+On November 25, you wrote about an idea for building a specialized knowledge base around Korean tourism and travel.
+
+On December 6, you committed to **Narang.ai**.
+
+Within weeks, you had:
+
+- Secured the domain.
+- Started market validation.
+- Developed the application and reached staging.
+- Conducted your first feedback interview.
+- Shown the product to other people.
+- Received UX feedback.
+- Started integrating, versioning and testing.
+- Established a tentative target for an MVP and alpha launch.
+
+The difference in the tone of your journal is striking. Earlier in the year, you were frequently wondering what to do with your time. By December, you were struggling to find enough time to do everything you wanted.
+
+You had found a destination to steer toward.
+
+---
+
+# Your biggest highlights
+
+If I were making a highlight reel of your year, these would make the cut.
+
+### 🏆 Biggest personal achievement
+**Riding 106 km less than a month after picking up your bicycle.**
+
+Especially because you were aiming for 60 km. There's something very characteristic of you about that.
+
+### 🎨 Biggest creative achievement
+**Going from learning DJing to recording an hour-long set and teaching a lesson.**
+
+You demonstrated that you're capable of developing a functional skill remarkably quickly.
+
+### 🚀 Most promising development
+**Starting Narang.ai.**
+
+Whatever eventually happens to the business, it represents a meaningful convergence of your technical abilities, curiosity, knowledge of Korea and desire to create something useful.
+
+### 🌏 Best adventures
+**The spontaneous Daegu motorcycle trip, Japan, Hawaii and your long cycling excursions.**
+
+I particularly liked your description of Hawaii:
+
+> “nice to chill and live in a different mode for a while with a different routine and different priorities.”
+
+I think you could use more of that.
+
+### ❤️ Most underrated achievement
+**Showing up for your family.**
+
+Meeting your parents at airports, spending time with them around Seoul, checking in during hospital visits, visiting Jeju, spending time with your sister's family and thinking about gifts.
+
+These things rarely received the same attention in your journal as your technical or fitness accomplishments. They deserve more credit.
+
+### 📖 Most consistent achievement
+**The journal itself.**
+
+You documented almost every day of the year, including days when you had absolutely nothing interesting to report.
+
+For someone who frequently worries about their inability to maintain habits, that's significant evidence to the contrary.
+
+---
+
+# What I learned about you from reading your year
+
+## 1. You're more disciplined than you think
+
+You frequently describe yourself as lazy, unproductive, distracted or incapable of consistency.
+
+But your journal contains substantial evidence of discipline:
+
+- Months of regular strength training.
+- Repeated long-distance cycling.
+- Daily journaling.
+- Detailed tracking of medical treatment.
+- Sustained periods of independent learning.
+- Intensive product development.
+
+I think your bigger challenge is **directing and regulating your attention**.
+
+Once something captures your interest, getting yourself to work on it is rarely the problem. Getting yourself to stop, maintain balance, or continue once the novelty disappears seems much harder.
+
+That distinction matters for how you design your life.
+
+## 2. You thrive when progress is visible
+
+Cycling gave you distance, power, speed and endurance.
+
+Powerlifting gave you weight, repetitions and technique.
+
+Narang gives you working features, deployments and feedback.
+
+Music was harder because the destination was more ambiguous, the learning paths were endless, and it was difficult to determine when you were ready.
+
+You seem to do particularly well when you can answer three questions:
+
+- What am I working toward?
+- What can I do today?
+- How will I know I've improved?
+
+I'd deliberately design future projects around those questions.
+
+## 3. You have a tendency to turn preparation into a hobby
+
+You're exceptionally good at researching things.
+
+Equipment, software, courses, workflows, technical fundamentals, optimization, component compatibility, learning methodologies.
+
+You genuinely enjoy understanding how things work. That's a strength.
+
+But sometimes the preparation becomes so interesting that the original objective quietly disappears.
+
+You wanted to make music and ended up studying a tremendous amount of music theory and audio engineering. You wanted to ride bicycles and became deeply involved in bicycle mechanics. You wanted to build software and started building increasingly sophisticated development workflows.
+
+Be aware of when the supporting activity starts consuming the main activity.
+
+## 4. You want belonging more than you sometimes acknowledge
+
+Your journal repeatedly returns to community, connection, usefulness, inclusion and purpose.
+
+You have considerable independence and seem comfortable spending long periods alone. Yet there are recurring feelings of emptiness when your relationships become predominantly transactional, incidental or online.
+
+I suspect you would benefit enormously from having a small group of people who:
+
+- Expect to see you regularly.
+- Notice when you're absent.
+- Care about what you're working on.
+- Occasionally need your help.
+- Offer their own help without being asked.
+
+You seem to want to be a meaningful part of other people's lives.
+
+That's worth taking seriously as a life goal.
+
+## 5. You're quite hard on yourself about time
+
+One of the most recurring phrases throughout your journal is some variation of:
+
+*Where did the day go?*
+
+You also frequently characterize days spent resting, recovering, seeing family or simply enjoying yourself as unproductive.
+
+Two entries from your Jeju trip illustrate this particularly well:
+
+> “hung out with family. slept a lot, caught up on sleep and feel good.”
+
+And two days later:
+
+> “hung out with family. nothing too productive”
+
+I wish you'd give yourself more credit for living your life.
+
+There is a difference between losing six hours to compulsively watching markets and spending six hours with people you love. Your internal productivity accounting sometimes seems to treat both as lost time.
+
+---
+
+# My advice for you in 2027
+
+## 1. Make 2027 the year of finishing things
+
+You have demonstrated an extraordinary capacity to start things and develop competence.
+
+I'd spend this year practicing completion.
+
+Choose a small number of outcomes that produce something tangible in the world.
+
+| Area | Suggested 2027 goal |
+|---|---|
+| Narang | Launch it and get real people using it |
+| Music | Finish and share one original song |
+| DJing | Perform one public set in Seoul |
+| Cycling | Complete a planned cycling adventure |
+| Relationships | Establish a recurring in-person gathering |
+| Personal | Continue journaling and add a monthly reflection |
+
+You don't need to become an expert in any of these before completing them.
+
+In fact, you gave yourself some excellent advice on December 6:
+
+> **“Make it exist first, and improve on it.”**
+
+I'd make that your motto for the entire year.
+
+## 2. Give Narang a real chance, with boundaries
+
+I think Narang deserves a substantial, focused experiment.
+
+Give yourself 90 days of serious effort, with milestones tied to actual users.
+
+- **January:** Get a usable version into people's hands.
+- **February:** Observe how people use it and identify what they genuinely need.
+- **March:** Evaluate whether people return, recommend it or demonstrate willingness to pay.
+
+Be careful about spending too much time perfecting your AI development workflows before validating the product.
+
+Also, notice what happened in December. Exercise started disappearing, sleep needed recovery days, and everything else began taking a back seat.
+
+Your enthusiasm is valuable. Protect the conditions that allow you to sustain it.
+
+## 3. Establish a minimum routine that survives hyperfocus
+
+You don't need a perfect daily schedule. I think you'd benefit from a handful of commitments that remain intact regardless of your current obsession.
+
+My suggestion:
+
+- **Three strength-training sessions per week.**
+- **Two cardio sessions per week.**
+- **One recurring social commitment.**
+- **One intentional check-in with family.**
+- **A reasonably consistent wake-up window.**
+- **One short weekly review.**
+
+On difficult weeks, reduce the duration and intensity.
+
+The point is to keep the rest of your life functioning while you're excited about something new.
+
+## 4. Seriously reconsider your relationship with trading
+
+This is probably the advice I'd be most emphatic about.
+
+Trading appears to have cost you considerably more than money this year.
+
+It cost you sleep, attention, emotional energy, motivation and time you had intended to spend doing other things.
+
+On September 15, you described being ready to go cycling, making a trade, spending two hours watching it, and then having no motivation left to ride.
+
+That's a very real opportunity cost.
+
+I'd consider taking a substantial break from active trading, or at minimum establishing strict limits around when and how much attention you give it.
+
+Then observe what happens to your sleep, mood, productivity and general enjoyment of life.
+
+Your attention is one of your most valuable resources. Be extremely selective about what gets unrestricted access to it.
+
+## 5. Build a local community through repetition
+
+You spent a considerable amount of time thinking about finding the right community.
+
+I'd approach this in a very practical way.
+
+Pick one activity involving roughly the same people, at the same time, every week, and keep showing up for six months.
+
+Possibilities that seem particularly suited to you:
+
+- A cycling club.
+- A regular DJ or open mic night.
+- A small group of independent software builders.
+- A weekly coworking session.
+- A hiking group.
+- Hosting a recurring dinner or gathering yourself.
+
+You have enough interests and enough skills to create opportunities for other people to connect.
+
+And you don't necessarily have to wait for someone else to organize them.
+
+## 6. Give yourself permission to be a beginner in public
+
+I suspect this would unlock a lot for you creatively.
+
+Release the imperfect song. Play the set with a few awkward transitions. Show someone the unfinished application. Teach something you're still learning yourself.
+
+Your DJ lesson is a great example. You prepared for one piece of equipment, arrived to find another, improvised, and it went pretty well.
+
+You can trust your ability to adapt a little more.
+
+## 7. Change how you journal slightly
+
+Your journal is excellent at documenting **what happened**. I'd add a little more about **what mattered**.
+
+Once a week, answer these five questions:
+
+1. What gave me energy this week?
+2. What drained me?
+3. What did I create, finish or contribute?
+4. Who did I feel connected to?
+5. What do I want to remember about this week?
+
+This would also help with the time blindness you described at the beginning of the year. It gives each week an identity beyond a sequence of completed and incomplete tasks.
+
+---
+
+# What I'd like you to remember about yourself
+
+You seem to be searching for a purpose that will make all your interests, abilities and experiences fit together.
+
+I'm not sure you need to figure that out in advance.
+
+Looking through your journal, there's already a fairly coherent picture of what you enjoy:
+
+- Understanding complicated things.
+- Building and fixing things.
+- Developing mastery.
+- Challenging yourself physically.
+- Exploring new places.
+- Helping and teaching people.
+- Creating experiences for others.
+- Being part of something meaningful.
+
+There are thousands of ways to build a good life around those qualities.
+
+You don't have to identify the single perfect one before committing to any of them.
+
+On September 18, you wrote:
+
+> “I was thinking, maybe my purpose is just to be prepared and be open, and be ready to be called to action.”
+
+I think you've done quite a lot of preparation already.
+
+**Maybe 2027 is the year you start calling yourself to action.**
+
+---
+
+## If I had to give your year a title
+
+**2026 — The Year of Finding My Bearings**
+
+And for next year:
+
+**2027 — The Year of Making Things Real**
+
+Build the product. Release the song. Play the set. Take the trip. Invite the people over. Keep lifting. Call your parents. Get some sleep.
+
+And occasionally, let yourself have a perfectly good day that produces absolutely nothing.
+
 ## 12/31/26 - Thursday
 - Happy New Year :) went to a gathering at B's place. L and M were there as well. surprisingly Y showed up, but glad she seems to be doing ok. was a nice time overall. 
 
